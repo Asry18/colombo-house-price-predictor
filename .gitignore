@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# macOS / Editors
+.DS_Store
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw scraped data & checkpoints (large intermediate files)
+data/raw/*.csv
+data/raw/*.jsonl
+data/raw/*.json
+data/raw/*.log
+
+# Saved model binaries (optional: track small models or use releases)
+*.pkl
+*.joblib
+*.cbm
