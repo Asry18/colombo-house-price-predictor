@@ -1,0 +1,277 @@
+{
+  "raw_counts": {
+    "ikman": 9972,
+    "lankapropertyweb": 3839,
+    "total": 13811
+  },
+  "dropped_reasons": {
+    "perches_out_of_range": 29,
+    "price_out_of_range": 147,
+    "sqft_out_of_range": 66,
+    "price_per_sqft_outlier": 4,
+    "non_colombo_suburb": 854,
+    "missing_core_numeric": 231,
+    "bedrooms_out_of_range": 3,
+    "sold_listing": 8
+  },
+  "top_dropped_non_colombo": [
+    [
+      "Wattala",
+      65
+    ],
+    [
+      "Kadawatha",
+      55
+    ],
+    [
+      "Ja Ela",
+      52
+    ],
+    [
+      "Negombo",
+      51
+    ],
+    [
+      "Kandy",
+      47
+    ],
+    [
+      "Kandana",
+      40
+    ],
+    [
+      "Gampaha",
+      28
+    ],
+    [
+      "Galle",
+      28
+    ],
+    [
+      "Kelaniya",
+      26
+    ],
+    [
+      "Panadura",
+      23
+    ],
+    [
+      "Kiribathgoda",
+      19
+    ],
+    [
+      "Ahangama",
+      18
+    ],
+    [
+      "Ragama",
+      15
+    ],
+    [
+      "Nuwara Eliya",
+      12
+    ],
+    [
+      "Kurunegala",
+      11
+    ]
+  ],
+  "top_mapped_aliases": [
+    [
+      "Talawatugoda -> Thalawathugoda",
+      1025
+    ],
+    [
+      "Colombo 5 -> Colombo 05",
+      278
+    ],
+    [
+      "Colombo 7 -> Colombo 07",
+      189
+    ],
+    [
+      "Colombo 6 -> Colombo 06",
+      150
+    ],
+    [
+      "Colombo 3 -> Colombo 03",
+      133
+    ],
+    [
+      "Pita Kotte -> Kotte",
+      118
+    ],
+    [
+      "Colombo 8 -> Colombo 08",
+      77
+    ],
+    [
+      "Ethul Kotte -> Kotte",
+      50
+    ],
+    [
+      "Pelawatte -> Battaramulla",
+      47
+    ],
+    [
+      "Hokandara -> Thalawathugoda",
+      47
+    ],
+    [
+      "Rathmalana -> Ratmalana",
+      43
+    ],
+    [
+      "Colombo 4 -> Colombo 04",
+      34
+    ],
+    [
+      "Colombo 9 -> Colombo 09",
+      23
+    ],
+    [
+      "Colombo 2 -> Colombo 02",
+      17
+    ],
+    [
+      "Koswatta -> Battaramulla",
+      14
+    ],
+    [
+      "Pepiliyana -> Nugegoda",
+      13
+    ],
+    [
+      "Kahathuduwa -> Polgasowita",
+      12
+    ],
+    [
+      "Thalahena -> Malabe",
+      10
+    ],
+    [
+      "Mirihana -> Nugegoda",
+      9
+    ],
+    [
+      "Katubedda -> Moratuwa",
+      7
+    ]
+  ],
+  "pre_dedup_count": 12469,
+  "duplicates_removed": {
+    "within_source": 4541,
+    "cross_source": 728,
+    "total": 5269
+  },
+  "final_counts": {
+    "total": 7200,
+    "by_source": {
+      "ikman": 5287,
+      "lankapropertyweb": 1913
+    },
+    "unique_suburbs": 48,
+    "top_15_suburbs": [
+      [
+        "Piliyandala",
+        1032
+      ],
+      [
+        "Nugegoda",
+        541
+      ],
+      [
+        "Thalawathugoda",
+        457
+      ],
+      [
+        "Battaramulla",
+        455
+      ],
+      [
+        "Athurugiriya",
+        367
+      ],
+      [
+        "Malabe",
+        365
+      ],
+      [
+        "Kottawa",
+        346
+      ],
+      [
+        "Boralesgamuwa",
+        323
+      ],
+      [
+        "Dehiwala",
+        302
+      ],
+      [
+        "Kotte",
+        256
+      ],
+      [
+        "Maharagama",
+        243
+      ],
+      [
+        "Homagama",
+        242
+      ],
+      [
+        "Colombo 05",
+        197
+      ],
+      [
+        "Rajagiriya",
+        192
+      ],
+      [
+        "Pannipitiya",
+        155
+      ]
+    ]
+  },
+  "final_distributions": {
+    "price_lkr": {
+      "min": 5200000,
+      "median": 57000000,
+      "mean": 90600026,
+      "max": 950000000
+    },
+    "house_size_sqft": {
+      "min": 440.0,
+      "median": 2900.0,
+      "max": 19974.0
+    },
+    "land_size_perches": {
+      "min": 2.0,
+      "median": 10.0,
+      "max": 117.0
+    }
+  },
+  "engineered_coverage": {
+    "latitude_longitude_pct": 100.0,
+    "distance_to_colombo_km_pct": 100.0,
+    "storeys_filled": 4440,
+    "storeys_pct": 61.7,
+    "furnishing_counts": {
+      "Unknown": 5738,
+      "Unfurnished": 732,
+      "Furnished": 585,
+      "Semi-furnished": 145
+    },
+    "binary_feature_counts": {
+      "is_brand_new": 1941,
+      "has_pool": 645,
+      "has_ac": 1963,
+      "has_solar": 778,
+      "has_rooftop": 1755,
+      "has_maids_room": 921,
+      "is_gated_community": 309,
+      "has_parking": 4669
+    }
+  }
+}
